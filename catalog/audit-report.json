@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "modVersion": "0.3.0",
-  "effectiveEntries": 265271,
+  "effectiveEntries": 265307,
   "statuses": {
     "codex_complete_source_clause_templates": 2286,
     "codex_direct_source_compared": 11706,
@@ -9,10 +9,10 @@
     "codex_source_compared_editorial": 29597,
     "codex_source_supported_correction": 20,
     "codex_source_supported_label_alignment": 1,
-    "machine": 196209,
+    "machine": 195755,
     "protected_music_original": 7,
     "protected_original": 34,
-    "reviewed": 24426,
+    "reviewed": 24916,
     "safety-repaired": 8
   },
   "protectedMusicKeys": 430,
