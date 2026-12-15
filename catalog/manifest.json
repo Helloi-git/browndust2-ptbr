@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "modVersion": "0.3.0",
-  "expectedEffectiveEntries": 265270,
+  "expectedEffectiveEntries": 265271,
   "protectedMusicKeys": 430,
   "protectedMusicSources": 320,
   "files": [
     {
       "file": "complete.jsonl",
-      "bytes": 95322475,
-      "sha256": "a509a91cd6272438c48528823e4823b956de14c6c24d5ff6b16c9a5557e90950"
+      "bytes": 95322920,
+      "sha256": "7ef9544ae818e4844dbfa85449a354389168ee94cf721d1dc47819f2594c45ce"
     },
     {
       "file": "hardcoded.jsonl",
