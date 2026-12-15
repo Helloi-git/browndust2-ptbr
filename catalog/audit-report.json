@@ -5,14 +5,14 @@
   "statuses": {
     "codex_complete_source_clause_templates": 2286,
     "codex_direct_source_compared": 11706,
-    "codex_prior_authored_reuse": 979,
+    "codex_prior_authored_reuse": 977,
     "codex_source_compared_editorial": 29597,
     "codex_source_supported_correction": 20,
     "codex_source_supported_label_alignment": 1,
-    "machine": 196584,
+    "machine": 196209,
     "protected_music_original": 7,
     "protected_original": 34,
-    "reviewed": 24049,
+    "reviewed": 24426,
     "safety-repaired": 8
   },
   "protectedMusicKeys": 430,
