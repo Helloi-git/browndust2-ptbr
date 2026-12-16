@@ -72,22 +72,34 @@ Conteúdo acrescentado depois do catálogo publicado pode continuar em inglês. 
 
 Capturas reais com a tradução ativa. Elas ilustram o projeto e não certificam, isoladamente, compatibilidade com clientes posteriores.
 
-| Interface principal | Diálogos em português |
-| --- | --- |
-| ![Lobby e menus em português](./assets/screenshots/01-interface-principal.png) | ![Diálogo de Justia durante a história](./assets/screenshots/02-dialogo.png) |
-
-| Pacotes de história | Histórias Cotidianas |
-| --- | --- |
-| ![Descrição do Pacote de História Mist Man](./assets/screenshots/03-pacote-de-historia.png) | ![Lista de Histórias Cotidianas traduzidas](./assets/screenshots/04-historias-cotidianas.png) |
-
-| Crônicas | Glossário |
-| --- | --- |
-| ![Crônicas e linha do tempo do mundo](./assets/screenshots/05-cronicas.png) | ![Glossário com explicações sobre o mundo do jogo](./assets/screenshots/06-glossario.png) |
-
-<table>
+<table width="100%">
   <tr>
-    <th width="50%">Loja e itens</th>
-    <th width="50%">Aplicativo atualizador</th>
+    <th width="50%" align="center">Interface principal</th>
+    <th width="50%" align="center">Diálogos em português</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="./assets/screenshots/01-interface-principal.png" alt="Lobby e menus em português" width="480" /></td>
+    <td width="50%" align="center"><img src="./assets/screenshots/02-dialogo.png" alt="Diálogo de Justia durante a história" width="480" /></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center">Pacotes de história</th>
+    <th width="50%" align="center">Histórias Cotidianas</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="./assets/screenshots/03-pacote-de-historia.png" alt="Descrição do Pacote de História Mist Man" width="480" /></td>
+    <td width="50%" align="center"><img src="./assets/screenshots/04-historias-cotidianas.png" alt="Lista de Histórias Cotidianas traduzidas" width="480" /></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center">Crônicas</th>
+    <th width="50%" align="center">Glossário</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="./assets/screenshots/05-cronicas.png" alt="Crônicas e linha do tempo do mundo" width="480" /></td>
+    <td width="50%" align="center"><img src="./assets/screenshots/06-glossario.png" alt="Glossário com explicações sobre o mundo do jogo" width="480" /></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center">Loja e itens</th>
+    <th width="50%" align="center">Aplicativo atualizador</th>
   </tr>
   <tr>
     <td width="50%" align="center"><img src="./assets/screenshots/07-loja.png" alt="Loja com descrições e nomes de itens em português" width="480" /></td>
