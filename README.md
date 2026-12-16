@@ -84,9 +84,16 @@ Capturas reais com a tradução ativa. Elas ilustram o projeto e não certificam
 | --- | --- |
 | ![Crônicas e linha do tempo do mundo](./assets/screenshots/05-cronicas.png) | ![Glossário com explicações sobre o mundo do jogo](./assets/screenshots/06-glossario.png) |
 
-| Loja e itens | Aplicativo atualizador |
-| --- | --- |
-| ![Loja com descrições e nomes de itens em português](./assets/screenshots/07-loja.png) | ![Atualizador com o mod 0.4.0 instalado](./assets/screenshots/08-atualizador.png) |
+<table>
+  <tr>
+    <th width="50%">Loja e itens</th>
+    <th width="50%">Aplicativo atualizador</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="./assets/screenshots/07-loja.png" alt="Loja com descrições e nomes de itens em português" width="480" /></td>
+    <td width="50%" align="center"><img src="./assets/screenshots/08-atualizador.png" alt="Atualizador com o mod 0.4.0 instalado" width="480" /></td>
+  </tr>
+</table>
 
 ## 07 / CÓDIGO E TRANSPARÊNCIA
 
