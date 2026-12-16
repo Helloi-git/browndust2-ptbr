@@ -72,15 +72,21 @@ Conteúdo acrescentado depois do catálogo publicado pode continuar em inglês. 
 
 Capturas reais com a tradução ativa. Elas ilustram o projeto e não certificam, isoladamente, compatibilidade com clientes posteriores.
 
-| Interface e equipamentos | Diálogo e história |
+| Interface principal | Diálogos em português |
 | --- | --- |
-| ![Interface principal](./assets/screenshots/01-interface-principal.webp) | ![Diálogo](./assets/screenshots/03-dialogo.webp) |
-| ![Equipamentos](./assets/screenshots/02-equipamentos.webp) | ![Pacote de história](./assets/screenshots/04-pacote-de-historia.webp) |
+| ![Lobby e menus em português](./assets/screenshots/01-interface-principal.png) | ![Diálogo de Justia durante a história](./assets/screenshots/02-dialogo.png) |
 
-| Histórias e Crônicas | Glossário e Guia |
+| Pacotes de história | Histórias Cotidianas |
 | --- | --- |
-| ![Histórias Cotidianas](./assets/screenshots/05-historias-cotidianas.webp) | ![Glossário](./assets/screenshots/07-glossario.webp) |
-| ![Crônicas](./assets/screenshots/06-cronicas.webp) | ![Guia](./assets/screenshots/08-guia.webp) |
+| ![Descrição do Pacote de História Mist Man](./assets/screenshots/03-pacote-de-historia.png) | ![Lista de Histórias Cotidianas traduzidas](./assets/screenshots/04-historias-cotidianas.png) |
+
+| Crônicas | Glossário |
+| --- | --- |
+| ![Crônicas e linha do tempo do mundo](./assets/screenshots/05-cronicas.png) | ![Glossário com explicações sobre o mundo do jogo](./assets/screenshots/06-glossario.png) |
+
+| Loja e itens | Aplicativo atualizador |
+| --- | --- |
+| ![Loja com descrições e nomes de itens em português](./assets/screenshots/07-loja.png) | ![Atualizador com o mod 0.4.0 instalado](./assets/screenshots/08-atualizador.png) |
 
 ## 07 / CÓDIGO E TRANSPARÊNCIA
 
