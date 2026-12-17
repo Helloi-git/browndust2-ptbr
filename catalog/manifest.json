@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
   "modVersion": "0.4.0",
-  "expectedEffectiveEntries": 271437,
+  "expectedEffectiveEntries": 271497,
   "protectedMusicKeys": 449,
   "protectedMusicSources": 334,
   "registeredExactCorrections": 57,
   "retainedOriginalPending": 1,
-  "editoriallyCompletedEntries": 270546,
+  "editoriallyCompletedEntries": 270606,
   "contextPendingEntries": 442,
   "literalNotUsedPending": 404,
   "otherContextPending": 38,
   "files": [
     {
       "file": "complete-001.jsonl",
-      "bytes": 33557780,
-      "sha256": "ba7a57281d7a877bfa7ec1b75a3ae2f72d864aac5bf707434dd4a12810089245"
+      "bytes": 33580136,
+      "sha256": "7cc2da38276184d83b2c5cd91fa4be76b2882a65182385388f400760c850b175"
     },
     {
       "file": "complete-002.jsonl",
@@ -46,8 +46,8 @@
         "complete-003.jsonl",
         "complete-004.jsonl"
       ],
-      "bytes": 105766528,
-      "sha256": "640dc90250d4afd564d220b9351babe396fc5e3f6c0792aa6072a1190e64e552"
+      "bytes": 105788884,
+      "sha256": "eb944ebc67cf3500234b8c5aee5f28f8f7c12e41768181da944239ec6aa91eb5"
     },
     {
       "file": "hardcoded.jsonl",

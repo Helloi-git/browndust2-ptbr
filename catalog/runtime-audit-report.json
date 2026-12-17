@@ -1,10 +1,10 @@
 {
-  "expectedEffectiveRecords": 271437,
-  "effectiveRecords": 271437,
+  "expectedEffectiveRecords": 271497,
+  "effectiveRecords": 271497,
   "runtimeMarkerFailures": 0,
   "exactPairsValidated": 57,
   "retainedOriginalPending": 1,
-  "validatedTranslationEntries": 271436,
+  "validatedTranslationEntries": 271496,
   "qualifiedBuild": true,
   "ready": true,
   "failures": []
